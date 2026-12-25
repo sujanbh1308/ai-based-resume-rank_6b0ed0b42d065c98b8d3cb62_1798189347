@@ -1,2 +1,25 @@
+node_modules/
+dist/
+.aws-sam/
+.venv/
 __pycache__/
+.pytest_cache/
+.jwt-secret
 .env
+.env.local
+.env.production
+.env.*.local
+*.pem
+*.key
+*.pyc
+
+site.zip
+
+# Additional sensitive files
+.env.*
+!.env.example
+*.csv
+*.p12
+*.pfx
+*.sqlite
+*.db
